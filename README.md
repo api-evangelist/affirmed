@@ -82,7 +82,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Affirmed Domain Security](https://apis.io/security/affirmed/affirmed-domain-security/)
+- [Affirmed Networks Domain Security](https://apis.io/security/affirmed/affirmed-domain-security/)
 
 ## Where to find this API
 
